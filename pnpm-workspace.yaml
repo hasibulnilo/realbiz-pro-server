@@ -1,0 +1,25 @@
+packages:
+  - '.'
+
+overrides:
+  '@nestjs-modules/mailer>mjml': '^5.0.0-alpha.4'
+  '@nestjs-modules/mailer>nodemailer': '^7.0.11'
+  nodemailer: '^7.0.11'
+  glob: '^11.0.3'
+  validator: '^13.15.22'
+  jws: '^3.2.3'
+  js-yaml: '^4.1.1'
+  body-parser: '^2.2.1'
+
+allowBuilds:
+  '@firebase/util': false
+  '@nestjs/core': true
+  '@parcel/watcher': false
+  '@scarf/scarf': false
+  argon2: false
+  bcrypt: false
+  msgpackr-extract: false
+  protobufjs: false
+  puppeteer: false
+  sharp: false
+  unrs-resolver: false
